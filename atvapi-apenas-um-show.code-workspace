@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../atv api/images"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "atvapi-apenas-um-show"
+	}
+}
